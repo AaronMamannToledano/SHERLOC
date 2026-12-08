@@ -20,7 +20,7 @@ from pycox.models import CoxPH
 from sksurv.linear_model import CoxPHSurvivalAnalysis
 from sksurv.util import Surv
 import train_sherloc_pada1 as T
-from mtl_benchmark import metrics
+from eval_metrics import metrics
 
 
 def fit_net(cfg, X, y, n_genes, n_panel, n_cln, seed):

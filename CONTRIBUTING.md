@@ -45,7 +45,7 @@ pytest
 
 Tests live under `tests/`. New model components or data utilities should ship
 with at least a smoke test that verifies shapes/dtypes on a small synthetic
-input — see `tests/fixtures/` for the toy dataset used by CI.
+input, as in `tests/test_smoke.py`.
 
 ## Pull requests
 
@@ -55,7 +55,7 @@ input — see `tests/fixtures/` for the toy dataset used by CI.
    [Conventional Commits](https://www.conventionalcommits.org/) (`feat:`,
    `fix:`, `docs:`, `refactor:`, `test:`, `chore:`).
 3. Update the README or docstrings if your change affects user-facing behavior.
-4. Make sure CI is green.
+4. Make sure `pytest` passes.
 5. Open a PR describing **what** changed and **why**, and link any related
    issue.
 

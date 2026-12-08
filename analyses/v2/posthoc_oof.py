@@ -18,7 +18,7 @@ import numpy as np, pandas as pd, torch, torchtuples as tt
 from pycox.models import CoxPH
 from sklearn.model_selection import StratifiedKFold
 import train_sherloc_pada1 as T
-from mtl_benchmark import metrics
+from eval_metrics import metrics
 from posthoc_holdout import breslow_surv, beta_fit
 
 

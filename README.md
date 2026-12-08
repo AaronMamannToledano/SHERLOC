@@ -154,7 +154,8 @@ out, please cite the preprint directly:
 ```bibtex
 @article{mamann_sherloc_2026,
   author  = {Mamann, Aaron and Das, Jyotishka and Benkirane, Hakim and Bugiotti, Francesca
-             and Bernard, Elsa and Besse, Benjamin and Michiels, Stefan and Cournede, Paul-Henry},
+             and Bidard, Fran{\c{c}}ois-Cl{\'e}ment and Berger, Fr{\'e}d{\'e}rique and Lemonnier, J{\'e}r{\^o}me
+             and Bernard, Elsa and Besse, Benjamin and Michiels, Stefan and Courn{\`e}de, Paul-Henry},
   title   = {SHERLOC: interpretable deep learning of longitudinal ctDNA for early treatment monitoring
              in breast and lung cancer},
   journal = {bioRxiv},
@@ -212,18 +213,15 @@ SHERLOC/
 │   └── v2/                               # V2 article: PADA-1 and IMpower150 (see its README)
 │
 ├── docs/
-│   ├── index.html                        # Overview page (GitHub Pages)
 │   └── sherloc_architecture.{svg,png}    # Architecture figure (Figure 1b of the V2 article)
 │
-├── tests/                                # Smoke tests run in CI
+├── tests/                                # Unit and smoke tests (pytest)
 │   ├── __init__.py
 │   ├── test_smoke.py
 │   ├── test_losses.py
 │   └── test_recalibration.py
 │
 ├── .github/
-│   ├── workflows/
-│   │   └── ci.yml                        # Lint + pytest on push / PR
 │   ├── ISSUE_TEMPLATE/
 │   │   ├── bug_report.yml
 │   │   ├── feature_request.yml
@@ -236,7 +234,6 @@ SHERLOC/
 ├── CITATION.cff                          # "Cite this repository" metadata
 ├── CHANGELOG.md
 ├── CONTRIBUTING.md                       # Contributor guide
-├── REPO_CLEANUP.md                       # One-time housekeeping checklist
 ├── LICENSE
 ├── .gitignore
 └── README.md

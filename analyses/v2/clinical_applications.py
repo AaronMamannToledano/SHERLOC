@@ -35,7 +35,7 @@ from sksurv.util import Surv
 import train_sherloc_pada1 as T
 import posthoc_benchmark as B
 from posthoc_holdout import breslow_surv, beta_fit
-from mtl_benchmark import metrics
+from eval_metrics import metrics
 
 warnings.filterwarnings("ignore")
 OUT = Path("results/clinical_applications")

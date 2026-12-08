@@ -10,7 +10,7 @@ from pathlib import Path
 import numpy as np, pandas as pd
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # analyses/v2
-from mtl_benchmark import metrics
+from eval_metrics import metrics
 D = Path("results/benchmark_response_longitudinal/jm")
 P = Path(sys.argv[1]) if len(sys.argv) > 1 else D                     # folder with pred_split*.csv
 OUT = sys.argv[2] if len(sys.argv) > 2 else "results/benchmark_response_longitudinal/JointModel_metrics_per_split.csv"

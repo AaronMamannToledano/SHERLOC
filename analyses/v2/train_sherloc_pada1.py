@@ -51,7 +51,6 @@ from sherloc_models.RNN import RNN_timesteps                  # noqa: E402
 from sherloc_models.GRU import GRU_timesteps                  # noqa: E402
 from sherloc_models.MLP_DeepSurv import MLP_DeepSurv          # noqa: E402
 from sherloc_models.SHERLOC_v2 import SHERLOC_v2              # noqa: E402
-from sherloc_models.novel import SHERLOC_NAM, SHERLOC_Proto     # noqa: E402
 
 # Same names as SHERLOC/scripts/train_DL.py
 METHODS = {
@@ -62,8 +61,6 @@ METHODS = {
     "GRU":                     GRU_timesteps,
     "MLP":                     MLP_DeepSurv,
     "SHERLOC_v2":              SHERLOC_v2,   # PADA-1 variant: optional linear output
-    "SHERLOC_NAM":             SHERLOC_NAM,  # neural additive model (optionally monotone in C2)
-    "SHERLOC_Proto":           SHERLOC_Proto,  # trajectory prototypes
 }
 
 DEVICE = torch.device("cpu")

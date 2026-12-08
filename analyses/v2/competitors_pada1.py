@@ -34,7 +34,7 @@ from sksurv.ensemble import RandomSurvivalForest
 from sksurv.linear_model import CoxnetSurvivalAnalysis
 from sksurv.util import Surv
 import train_sherloc_pada1 as T
-from mtl_benchmark import metrics
+from eval_metrics import metrics
 from benchmark import with_training, TRAIN_GRID
 
 warnings.filterwarnings("ignore")

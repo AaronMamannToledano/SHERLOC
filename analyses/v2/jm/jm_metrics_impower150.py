@@ -9,7 +9,7 @@ import sys
 from pathlib import Path
 import numpy as np, pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # analyses/v2
-from mtl_benchmark import metrics
+from eval_metrics import metrics
 
 tp = sys.argv[1]
 D = Path("results/jm_impower150") / tp
