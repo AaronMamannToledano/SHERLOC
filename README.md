@@ -14,6 +14,7 @@ genes, and feeds every learned representation to a Cox layer with its own coeffi
 [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 [![bioRxiv](https://img.shields.io/badge/bioRxiv-2026.06.04.730097-b31b1b.svg)](https://doi.org/10.64898/2026.06.04.730097)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25012806.svg)](https://doi.org/10.5281/zenodo.25012806)
 [![Preprint](https://img.shields.io/badge/status-under%20review-orange.svg)]()
 
 ---
@@ -164,6 +165,9 @@ out, please cite the preprint directly:
   url     = {https://doi.org/10.64898/2026.06.04.730097}
 }
 ```
+
+To cite the code itself, use the Zenodo archive of the version used in the article:
+[doi:10.5281/zenodo.25012806](https://doi.org/10.5281/zenodo.25012806) (SHERLOC v2.0.1).
 
 > Once accepted, please replace this entry with the published journal reference.
 

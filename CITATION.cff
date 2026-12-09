@@ -45,6 +45,11 @@ keywords:
   - oncology
   - interpretable machine learning
 version: "2.0.1"
+doi: "10.5281/zenodo.25012806"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25012806"
+    description: "Zenodo archive of SHERLOC v2.0.1"
 date-released: "2026-12-09"
 
 preferred-citation:
