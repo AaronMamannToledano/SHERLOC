@@ -44,8 +44,8 @@ keywords:
   - deep learning
   - oncology
   - interpretable machine learning
-version: "2.0.0"
-date-released: "2026-12-08"
+version: "2.0.1"
+date-released: "2026-12-09"
 
 preferred-citation:
   type: article

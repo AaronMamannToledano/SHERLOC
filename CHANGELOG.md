@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.1 — Archive release
+
+Same code as 2.0.0. Re-released so that the version can be archived on Zenodo with a DOI; only the version number
+changes.
+
 ## 2.0.0 — V2 of the article (PADA-1 and IMpower150)
 
 ### Fixed
