@@ -42,7 +42,7 @@ patients. SHERLOC is built for this setting, with very few parameters per kind o
 *   **Discrimination:** best C-index and integrated AUC among twelve methods (deep, recurrent and attention-based
     networks, penalised Cox models, random survival forests, FPCRF, Bayesian joint model) on 100 identical splits:
     C-index 0.696 / iAUC 0.770 in IMpower150 (landmark C4D1) and 0.733 / 0.765 in PADA-1 (landmark at cycle 2).
-*   **Added value over clinical covariates** (10 × 5-fold cross-fitting): C-index 0.73 vs 0.62 (PADA-1) and 0.70 vs 0.63
+*   **Added value over clinical covariates** (10 repeats of 5-fold cross-validation): C-index 0.73 vs 0.62 (PADA-1) and 0.70 vs 0.63
     (IMpower150); at 80% specificity, 60% of the patients who died within the horizon were flagged vs 34% and 44%
     with the clinical model.
 *   **Beyond radiological response:** SHERLOC risk groups separate survival within RECIST stable disease and partial

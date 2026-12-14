@@ -43,7 +43,8 @@ Paths can be changed in the `paths` section of each config. `clinical_crossfit_f
 | Out-of-fold recalibration of SHERLOC | `python posthoc_oof.py --config <config> --tag <ds> --seeds 0-99` | Results, recalibration |
 | Bayesian joint model (JMbayes2) | `python jm/prepare_jm_pada1.py`, `python jm/prepare_jm_impower150.py --tp 4tp` (and `3tp`, `2tp`); `bash jm/run_jm_v2_local.sh`, `bash jm/run_jm_impower150_local.sh all`; `python jm/jm_summary.py` | Fig. 2, Tables S1–S3 |
 | Pre-training ablation | `bash run_pretraining_ablation.sh`, then `python pretraining_ablation.py --summary` | Fig. S1 |
-| 10 × 5-fold cross-fitting, SHERLOC vs clinical Cox, risk groups, thresholds | `python clinical_crossfit.py` (both trials; `--trial` to run one) | Table 2, Fig. 4 |
+| 10 repeats of 5-fold cross-validation, SHERLOC vs clinical Cox, risk groups, thresholds | `python clinical_crossfit.py` (both trials; `--trial` to run one) | Table 2, Fig. 4 |
+| Clinical Cox model fitted on each whole cohort, HR per covariate | `python clinical_model_table.py` (after `clinical_crossfit.py`) | Table S5 |
 | Kaplan–Meier, RECIST-stratified analyses, response rules | `python clinical_crossfit_figures.py` | Fig. 3, Fig. 5, Fig. S2, Table 3 |
 | Interpretation (output-layer refits, marginal effects, end-to-end stability, permutation importance) | `python interpretation.py pada1` and `impower150_4tp`, then `--perm_only`; `python interpretation_figures.py` | Fig. 6, Fig. 7, Figs. S3–S4, Table S4 |
 | Article figures and tables | `python article_figures.py overview|benchmark|clinical|pretrain`, `python fig1b_svg.py`, `python article_table1.py`, `python gen_tables.py` | Fig. 1, Table 1, tables |
